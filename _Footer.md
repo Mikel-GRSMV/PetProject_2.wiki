@@ -1,0 +1,1 @@
+Далее рассмотрим JDBC Template, ORM
